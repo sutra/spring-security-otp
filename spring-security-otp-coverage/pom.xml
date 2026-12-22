@@ -7,9 +7,10 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.otp</groupId>
 		<artifactId>spring-security-otp</artifactId>
-		<version>3.0.0-SNAPSHOT</version>
+		<version>3.0.0</version>
 	</parent>
 	<artifactId>spring-security-otp-coverage</artifactId>
+	<packaging>pom</packaging>
 	<name>Spring Security OTP Coverage</name>
 	<description>Compute aggregated test code coverage.</description>
 	<properties>
