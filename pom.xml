@@ -21,7 +21,7 @@
 	<inceptionYear>2019</inceptionYear>
 	<properties>
 		<maven.compiler.release>17</maven.compiler.release>
-		<spring-security.version>6.5.9</spring-security.version>
+		<spring-security.version>6.5.10</spring-security.version>
 	</properties>
 	<modules>
 		<module>spring-security-otp-core</module>
