@@ -6,7 +6,7 @@ import org.oxerr.spring.security.otp.web.authentication.OTPAuthenticationFilter;
 import org.springframework.security.config.annotation.web.HttpSecurityBuilder;
 import org.springframework.security.config.annotation.web.configurers.AbstractAuthenticationFilterConfigurer;
 import org.springframework.security.web.authentication.AnonymousAuthenticationFilter;
-import org.springframework.security.web.util.matcher.AntPathRequestMatcher;
+import org.springframework.security.web.servlet.util.matcher.PathPatternRequestMatcher;
 import org.springframework.security.web.util.matcher.RequestMatcher;
 
 public final class OTPLoginConfigurer<H extends HttpSecurityBuilder<H>>
@@ -24,7 +24,7 @@ public final class OTPLoginConfigurer<H extends HttpSecurityBuilder<H>>
 	@Override
 	protected RequestMatcher createLoginProcessingUrlMatcher(
 			String loginProcessingUrl) {
-		return new AntPathRequestMatcher(loginProcessingUrl);
+		return PathPatternRequestMatcher.withDefaults().matcher(loginProcessingUrl);
 	}
 
 	@Override

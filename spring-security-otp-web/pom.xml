@@ -9,15 +9,15 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.otp</groupId>
 		<artifactId>spring-security-otp</artifactId>
-		<version>2.0.3</version>
+		<version>3.0.0</version>
 	</parent>
 	<artifactId>spring-security-otp-web</artifactId>
 	<name>Spring Security OTP Web</name>
 	<description>Spring Security OTP Web.</description>
 	<dependencies>
 		<dependency>
-			<groupId>javax.servlet</groupId>
-			<artifactId>javax.servlet-api</artifactId>
+			<groupId>jakarta.servlet</groupId>
+			<artifactId>jakarta.servlet-api</artifactId>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.security</groupId>

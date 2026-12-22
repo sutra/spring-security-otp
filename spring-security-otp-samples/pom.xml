@@ -9,13 +9,16 @@
 	<parent>
 		<groupId>org.oxerr.spring.security.otp</groupId>
 		<artifactId>spring-security-otp</artifactId>
-		<version>2.0.3</version>
+		<version>3.0.0</version>
 	</parent>
 	<groupId>org.oxerr.spring.security.otp.samples</groupId>
 	<artifactId>spring-security-otp-samples</artifactId>
 	<packaging>pom</packaging>
 	<name>Spring Security OTP Samples</name>
 	<description>Spring Security OTP Samples.</description>
+	<properties>
+		<skipPublishing>true</skipPublishing>
+	</properties>
 	<modules>
 		<module>spring-security-otp-samples-helloworld</module>
 	</modules>
