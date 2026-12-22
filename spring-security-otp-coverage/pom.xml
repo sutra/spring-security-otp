@@ -10,6 +10,7 @@
 		<version>3.0.0</version>
 	</parent>
 	<artifactId>spring-security-otp-coverage</artifactId>
+	<packaging>pom</packaging>
 	<name>Spring Security OTP Coverage</name>
 	<description>Compute aggregated test code coverage.</description>
 	<properties>
