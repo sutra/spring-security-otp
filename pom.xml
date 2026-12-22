@@ -13,7 +13,7 @@
 	</parent>
 	<groupId>org.oxerr.spring.security.otp</groupId>
 	<artifactId>spring-security-otp</artifactId>
-	<version>3.0.0</version>
+	<version>3.0.1</version>
 	<packaging>pom</packaging>
 	<name>Spring Security OTP</name>
 	<description>Spring Security one-time password.</description>
@@ -21,7 +21,7 @@
 	<inceptionYear>2019</inceptionYear>
 	<properties>
 		<maven.compiler.release>17</maven.compiler.release>
-		<spring-security.version>6.5.9</spring-security.version>
+		<spring-security.version>6.5.11</spring-security.version>
 	</properties>
 	<modules>
 		<module>spring-security-otp-core</module>
