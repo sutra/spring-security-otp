@@ -16,6 +16,9 @@
 	<packaging>pom</packaging>
 	<name>Spring Security OTP Samples</name>
 	<description>Spring Security OTP Samples.</description>
+	<properties>
+		<skipPublishing>true</skipPublishing>
+	</properties>
 	<modules>
 		<module>spring-security-otp-samples-helloworld</module>
 	</modules>
