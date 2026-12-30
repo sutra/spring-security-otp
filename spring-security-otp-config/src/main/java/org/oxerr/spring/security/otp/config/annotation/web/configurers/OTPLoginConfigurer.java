@@ -28,7 +28,7 @@ public final class OTPLoginConfigurer<H extends HttpSecurityBuilder<H>>
 	}
 
 	@Override
-	public void init(H http) throws Exception {
+	public void init(H http) {
 		super.init(http);
 
 		OTPAuthenticationProvider authenticationProvider = new OTPAuthenticationProvider(
@@ -38,7 +38,7 @@ public final class OTPLoginConfigurer<H extends HttpSecurityBuilder<H>>
 	}
 
 	@Override
-	public void configure(H http) throws Exception {
+	public void configure(H http) {
 
 		// Make sure the filter be registered in
 		// org.springframework.security.config.annotation.web.builders.FilterComparator
